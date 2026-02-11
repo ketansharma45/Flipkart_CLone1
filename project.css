@@ -547,10 +547,43 @@ a {
   height:100%;
 }
 
-.footer{
+.footerfirst{
   width:100%;
   height:320px;
   background-color:rgb(39, 35, 35);
-  color:green;
+  color:white;
+  display: flex;
  
+}
+.footer-first-cont{
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  row-gap: 10px;
+
+}
+
+.footer-first-cont .one h5{
+  padding: 5px;
+  gap: 50px;
+  color:gray;
+}
+.footer-second-cont{
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  row-gap: 10px;
+}
+.footer-second-cont div h5{
+  padding: 5px;
+  gap: 50px;
+  color:gray;
+}
+.footersecond{
+  width:100%;
+  height:100px;
+  background-color:rgb(39, 35, 35);
+  color:white;
+  display: flex;
+  justify-content: space-evenly;
 }
